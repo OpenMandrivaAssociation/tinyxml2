@@ -5,10 +5,10 @@
 Summary:	A small and simple XML parser
 Name:		tinyxml2
 Version:	11.0.0
-Release:	1
+Release:	2
 License:	zlib
 Group:		System/Libraries
-Url:		https://www.grinninglizard.com/tinyxml/
+Url:		https://github.com/leethomason/tinyxml2
 Source0:	https://github.com/leethomason/tinyxml2/archive/%{version}/%{name}-%{version}.tar.gz
 BuildRequires:	cmake ninja
 
